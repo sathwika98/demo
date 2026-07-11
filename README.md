@@ -1,4 +1,4 @@
 #  Repo demo
-A repository containing demo name
+A repository containing demo Name
 <br>
-Author - sathwika
+Author -- sathwika
